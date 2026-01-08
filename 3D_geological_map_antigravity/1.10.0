@@ -1,0 +1,2 @@
+Requirement already satisfied: scipy in c:\users\reo\appdata\local\python\pythoncore-3.14-64\lib\site-packages (1.16.3)
+Requirement already satisfied: numpy<2.6,>=1.25.2 in c:\users\reo\appdata\local\python\pythoncore-3.14-64\lib\site-packages (from scipy) (2.4.0)
